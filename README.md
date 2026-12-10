@@ -5,7 +5,15 @@
 **Institution:** Southeast Missouri State University  
 **Semester:** Fall 2026
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/avenpacha/CS505-Predictive-Maintenance/blob/main/CS505_Predictive_Maintenance.ipynb)
+## Viewing the Results
+
+The complete experimental workflow is available in the following notebook:
+
+[CS505_Predictive_Maintenance.ipynb](CS505_Predictive_Maintenance.ipynb)
+
+The notebook includes saved execution outputs, allowing readers to review the analysis without downloading the full raw dataset or rerunning the experiment.
+
+Readers who wish to execute the notebook can download a copy from this repository and upload it to their own Google Colab environment.
 
 ## Project Overview
 
@@ -40,7 +48,7 @@ The original raw dataset is not included in this repository due to its size. The
 
 ### Data Preparation and Feature Engineering
 
-The original vibration recordings were organized chronologically and checked for valid timestamps, numerical values, and sensor channel configurations.
+The original vibration recordings were organized chronologically, and selected recordings were checked for valid numerical values and sensor channel configurations.
 
 Seven statistical and spectral features were extracted for each available sensor channel:
 
@@ -72,6 +80,7 @@ Feature standardization was fitted using only the model-fitting observations and
 
 - 500 trees per model
 - Random seed of 42
+- Anomaly scores calculated by negating the scikit-learn `score_samples()` output
 - Higher anomaly scores indicate greater abnormality
 
 **PCA Reconstruction Error**
@@ -124,15 +133,7 @@ Higher alert rates do not necessarily indicate better anomaly detection performa
 
 ## Getting Started
 
-### Viewing the Results
-
-The complete experimental workflow is available in the following notebook:
-
-[CS505_Predictive_Maintenance.ipynb](CS505_Predictive_Maintenance.ipynb)
-
-The notebook includes saved execution outputs, allowing readers to review the analysis without downloading the full raw dataset or rerunning the experiment.
-
-The generated figures and comparative analysis tables are also available in the [results](results/) directory.
+The generated figures and comparative analysis tables are available in the [results](results/) directory.
 
 ### Reproducing the Experiment
 
@@ -142,7 +143,7 @@ The notebook was developed and executed using Python and Google Colab.
 2. Create a project folder in Google Drive.
 3. Create a `data/raw/` subdirectory within the project folder.
 4. Upload the original `IMS.zip` archive to `data/raw/`.
-5. Open the notebook in Google Colab.
+5. Download a copy of the notebook from this repository and upload it to your own Google Colab environment.
 6. Update the project directory (`ROOT`) in Section 1 and the processed feature file path (`PROC_DATA_PATH`) in Section 7 to match your Google Drive location.
 7. Execute Sections 1–10 sequentially.
 8. Review the interpretation, limitations, and conclusions in Section 11.
