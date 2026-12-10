@@ -1,0 +1,119 @@
+{
+    "experiment_metadata": {
+        "timestamp_utc": "2026-12-10T18:29:52.764298+00:00",
+        "git_commit": "untracked_or_colab_session",
+        "results_directory": "/content/drive/MyDrive/CS505_Predictive_Maintenance_Project/results"
+    },
+    "dataset_provenance": {
+        "dataset_source": "https://data.nasa.gov/dataset/ims-bearings",
+        "dataset_name": "NASA IMS Bearings",
+        "archive_filename": "IMS.zip",
+        "archive_sha256": "6cb42c263b0281c725abf99f4b9fcf49915c949f31dbd2333877dc2e06ce9ec2"
+    },
+    "experiment_settings": {
+        "sampling_rate_hz": 20480,
+        "random_seed": 42,
+        "max_files_per_run": 300,
+        "reference_fraction": 0.2,
+        "calibration_fraction": 0.25,
+        "threshold_quantile": 0.99,
+        "pca_explained_variance_target": 0.95
+    },
+    "environment": {
+        "python_version": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+        "numpy_version": "2.4.6",
+        "pandas_version": "2.2.3",
+        "scikit_learn_version": "1.6.1",
+        "scipy_version": "1.16.3"
+    },
+    "saved_artifacts": {
+        "bearing_model_comparison.csv": {
+            "size_bytes": 2323,
+            "sha256": "29c9a9763ed1114fd679ee63d2a0ac37db9f8689c02f7760ac8dcb33d9ec46bc"
+        },
+        "descriptive_model_comparison.csv": {
+            "size_bytes": 634,
+            "sha256": "79b3a8caebf0a2abef1ff0f64fa8e5b3f2ac1595b5c228912ac6efd75ce803b5"
+        },
+        "figures/1st_test_rms (1).png": {
+            "size_bytes": 85655,
+            "sha256": "e7e15d180ef4355cde25c44e412949857042c8ed3137e4f251e4f0ca565cf435"
+        },
+        "figures/1st_test_rms (2).png": {
+            "size_bytes": 85655,
+            "sha256": "e7e15d180ef4355cde25c44e412949857042c8ed3137e4f251e4f0ca565cf435"
+        },
+        "figures/1st_test_rms.png": {
+            "size_bytes": 85655,
+            "sha256": "e7e15d180ef4355cde25c44e412949857042c8ed3137e4f251e4f0ca565cf435"
+        },
+        "figures/2nd_test_rms (1).png": {
+            "size_bytes": 77428,
+            "sha256": "bf4b7dd63d64431e81e046a7932a48cc759590501b9e46607907dfde7a10b878"
+        },
+        "figures/2nd_test_rms (2).png": {
+            "size_bytes": 77428,
+            "sha256": "bf4b7dd63d64431e81e046a7932a48cc759590501b9e46607907dfde7a10b878"
+        },
+        "figures/2nd_test_rms.png": {
+            "size_bytes": 77428,
+            "sha256": "bf4b7dd63d64431e81e046a7932a48cc759590501b9e46607907dfde7a10b878"
+        },
+        "figures/3rd_test_rms (1).png": {
+            "size_bytes": 91382,
+            "sha256": "413e9e2b0b6f65c1ade08e5ef941142cd0ce8f9719f98b48850cc5ea67bdf4d0"
+        },
+        "figures/3rd_test_rms (2).png": {
+            "size_bytes": 91382,
+            "sha256": "413e9e2b0b6f65c1ade08e5ef941142cd0ce8f9719f98b48850cc5ea67bdf4d0"
+        },
+        "figures/3rd_test_rms.png": {
+            "size_bytes": 91382,
+            "sha256": "413e9e2b0b6f65c1ade08e5ef941142cd0ce8f9719f98b48850cc5ea67bdf4d0"
+        },
+        "figures/IMS_1st_test_1st_test_rms.png": {
+            "size_bytes": 88193,
+            "sha256": "600617cfcb45169db4970a13da3d5bc022cc28b1db648843a467d5d07a2eed82"
+        },
+        "figures/IMS_2nd_test_2nd_test_rms.png": {
+            "size_bytes": 78698,
+            "sha256": "350a0a1e237cd01f60dceac178fc4a7eef6650ffde6c904409e197c86340886e"
+        },
+        "figures/IMS_3rd_test_4th_test_txt_rms.png": {
+            "size_bytes": 94194,
+            "sha256": "2598a26458825792e651e0080bef9a49adae4f4ffcdaf2c614c8dd8076466166"
+        },
+        "figures/comparative_alert_rates.png": {
+            "size_bytes": 131699,
+            "sha256": "21f4caf9f239476ff596c8a9ddc4bb9feb6faf5b57ef9e8460807ccc525f0633"
+        },
+        "figures/set_1_iforest_anomaly_scores.png": {
+            "size_bytes": 589278,
+            "sha256": "e137995596af2991141caeca44600d04ba7463f9280521662badaa797b6bde38"
+        },
+        "figures/set_1_pca_anomaly_scores.png": {
+            "size_bytes": 502950,
+            "sha256": "2ce75465f6f0f0c0fb2a2a2d13ef5d096422dc9e277b1172ee964f0f4332a6e4"
+        },
+        "figures/set_2_iforest_anomaly_scores.png": {
+            "size_bytes": 677400,
+            "sha256": "3224cc847a1fa0440a7dc0aa9bb12a19a37f724b665b4e3afcc1333736db21d3"
+        },
+        "figures/set_2_pca_anomaly_scores.png": {
+            "size_bytes": 637393,
+            "sha256": "a2d9f88dd07ce2bcd7ce0fda018e789ae217c14d17e0bb7c4f3b6e504330efaf"
+        },
+        "figures/set_3_iforest_anomaly_scores.png": {
+            "size_bytes": 690257,
+            "sha256": "167a5a3868c526659eb1a00fbc9ba3c0aa95bfe6d10c1df70eba14be42c92068"
+        },
+        "figures/set_3_pca_anomaly_scores.png": {
+            "size_bytes": 610153,
+            "sha256": "943a5ef15a8af14c697f9e5828c2650a2ae22a4de0485ad4d40b9c217c129451"
+        },
+        "model_alert_agreement.csv": {
+            "size_bytes": 544,
+            "sha256": "895066a6d9e764bd87ef25919324fa4c72c47c0fdfbcf77430a204a55f7a913e"
+        }
+    }
+}
